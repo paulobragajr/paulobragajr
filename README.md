@@ -20,7 +20,7 @@
 
 ### 🏛️ Trajetória & Experiência Profissional
 
-- 🟢 **PicPay:** Dev Front Especialista | Mobile & Angular *(Jan/2023 – Presente)*
+- 🟢 **PicPay:** Dev Front Especialista | Mobile & Angular *(Jan/2023 – – Dez/2026)*
 - 🏦 **Banco Original:** Android Specialist / Mobile Specialist *(Set/2021 – Abr/2023)*
 - 🌐 **Stefanini Brasil:** Mobile Development Leader & Developer *(Set/2018 – Set/2021)*
 - ⚡ **SpeedWay Tecnologia:** Mobile & Web Developer *(Jan/2017 – Set/2018)*
