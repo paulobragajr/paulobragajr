@@ -1,8 +1,8 @@
 # Paulo Braga Junior
 
-<p align="left">
-  <strong>Dev Front Especialista | Mobile & Frontend</strong> no <strong>PicPay</strong>, com mais de uma década no desenvolvimento de software e liderança técnica. Especialista nos ecossistemas <strong>Android (Kotlin & Java)</strong>, <strong>iOS (Swift)</strong> e soluções híbridas/web (Angular & React Native), atuando em plataformas de alta escala e sistemas bancários críticos.
-</p>
+**Software Engineer | Mobile & Frontend**
+
+Software engineer with 10+ years of experience building mobile and web applications, with a background in technical leadership and financial technology products. Experienced across native Android (Kotlin and Java), iOS (Swift), and frontend/cross-platform solutions with Angular and React Native.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/paulobragajunior/" target="_blank">
@@ -18,24 +18,24 @@
 
 ---
 
-### 🏛️ Trajetória & Experiência Profissional
+### Professional Experience
 
-- 🟢 **PicPay:** Dev Front Especialista | Mobile & Angular *(Jan/2023 – – Dez/2026)*
-- 🏦 **Banco Original:** Android Specialist / Mobile Specialist *(Set/2021 – Abr/2023)*
-- 🌐 **Stefanini Brasil:** Mobile Development Leader & Developer *(Set/2018 – Set/2021)*
-- ⚡ **SpeedWay Tecnologia:** Mobile & Web Developer *(Jan/2017 – Set/2018)*
-- 📱 **Stefanini:** Mobile Developer *(Jul/2015 – Jan/2017)*
+- **PicPay:** Dev Front Especialista | Mobile & Angular *(Jan/2023 – 2026)*
+- **Banco Original:** Android Specialist / Mobile Specialist *(Sep/2021 – Apr/2023)*
+- **Stefanini Brasil:** Mobile Development Leader & Developer *(Sep/2018 – Sep/2021)*
+- **SpeedWay Tecnologia:** Mobile & Web Developer *(Jan/2017 – Sep/2018)*
+- **Stefanini:** Mobile Developer *(Jul/2015 – Jan/2017)*
 
 ---
 
-### 📱 Expertise & Core Stacks
+### Core Expertise
 
-- **Mobile Nativo & Híbrido:** Android (Kotlin & Java), iOS (Swift), React Native, Ionic.
-- **Frontend & Web:** Angular, TypeScript, JavaScript, HTML5/CSS3.
-- **Liderança & Engenharia:** Liderança Técnica, Facilitação Ágil, Code Review, Arquitetura de Software, CI/CD, Testes Automatizados e Monitoramento em Produção.
+- **Native & Cross-platform Mobile:** Android (Kotlin and Java), iOS (Swift), React Native, Ionic.
+- **Frontend & Web:** Angular, TypeScript, JavaScript, HTML5, CSS3.
+- **Software Engineering:** Technical leadership, software architecture, code review, CI/CD, automated testing, production monitoring, and agile collaboration.
 
 ---
 
 <p align="center">
-  <sub>Construindo soluções robustas, escaláveis e focadas na experiência do usuário.</sub>
+  <sub>Building reliable, scalable software with a focus on engineering quality and user experience.</sub>
 </p>
